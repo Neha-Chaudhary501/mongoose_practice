@@ -1,0 +1,30 @@
+json(javascript Object Notation)-use by us for store data.
+bson-data store in binary form internally by auto convertion ,means binary verion of json.
+              ------layers----
+db-college
+collection-class or section(Collections store documents) 
+documents-student
+             -------index
+storing data in sequencial form so that we can easily eccess data
+combinational indexing---make index on more than 
+           ---------update 
+1-create data
+2-find data(read)
+3-update (db.student.updateOne({"isActive":false},{"$set":{"isActive":true}}))
+if isActive present than upadte else add this.
+----------0 means exclusion
+----------1 means inclusion
+db.student.find({}, {a: 1, _id: 0})
+🔥 Kya hoga?
+
+👉 a show hoga
+👉 _id hide ho jayega
+             -------Find in aaray 
+1-db.student.find({"skills":{"$in":["Java"]}})
+2-db.student.find({"skills":"Java"})
+3-
+---find("isActive:true,isActive:false),we found where isActive false beacuse object have override
+-we can easly do this by (isActive:"$in:[true,false])
+-$in (any one match) 
+              ------------mongoose
+
